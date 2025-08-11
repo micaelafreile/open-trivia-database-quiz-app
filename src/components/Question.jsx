@@ -53,7 +53,7 @@ function Question({ choices }) {
   };
 
   if (error) return <p style={{ color: 'red' }}>{error}</p>;
-  if (!questionData) return <p>Loading your question, bestie...</p>;
+  if (!questionData) return <p>Loading your question!</p>;
 
   return (
     <div style={{ marginTop: '30px' }}>
